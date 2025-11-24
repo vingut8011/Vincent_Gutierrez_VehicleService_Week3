@@ -1,0 +1,14 @@
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\bin\Debug\net9.0\VehicleServiceApp.exe
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\bin\Debug\net9.0\VehicleServiceApp.deps.json
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\bin\Debug\net9.0\VehicleServiceApp.runtimeconfig.json
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\bin\Debug\net9.0\VehicleServiceApp.dll
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\bin\Debug\net9.0\VehicleServiceApp.pdb
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\obj\Debug\net9.0\VehicleServiceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\obj\Debug\net9.0\VehicleServiceApp.AssemblyInfoInputs.cache
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\obj\Debug\net9.0\VehicleServiceApp.AssemblyInfo.cs
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\obj\Debug\net9.0\VehicleServiceApp.csproj.CoreCompileInputs.cache
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\obj\Debug\net9.0\VehicleServiceApp.dll
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\obj\Debug\net9.0\refint\VehicleServiceApp.dll
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\obj\Debug\net9.0\VehicleServiceApp.pdb
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\obj\Debug\net9.0\VehicleServiceApp.genruntimeconfig.cache
+C:\Users\iaasi\OneDrive\Documents\Vincent_Gutierrez_VehicleService_Week3\VehicleServiceApp\obj\Debug\net9.0\ref\VehicleServiceApp.dll
